@@ -1,0 +1,14 @@
+name = "lean4-examples"
+version = "0.1.0"
+defaultTargets = ["lean4-examples"]
+
+[[lean_lib]]
+name = "Lean4Examples"
+
+[[lean_exe]]
+name = "lean4-examples"
+root = "Main"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
